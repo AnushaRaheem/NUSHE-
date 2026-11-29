@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Shop women's fashion at NUSHE` and discover your everyday elegance.">
+    <title>NUSHE` | Shop</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1026'/%3E%3Cpath d='M8 39c8-7 16 7 24 0s16 7 24 0M8 47c8-7 16 7 24 0s16 7 24 0' fill='none' stroke='%2328c6c1' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='m43 9 2.8 8.2L54 20l-8.2 2.8L43 31l-2.8-8.2L32 20l8.2-2.8L43 9Z' fill='%23e8c982'/%3E%3C/svg%3E">
+    <script src="js/products.js" defer></script>
+    <script src="js/shop.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner container">
+        <a class="brand" href="index.html" aria-label="NUSHE` home">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M4 25c5-5 10 5 16 0s11 5 16 0" />
+            <path d="M4 31c5-5 10 5 16 0s11 5 16 0" />
+            <path class="brand-star" d="m27 6 1.5 4.5L33 12l-4.5 1.5L27 18l-1.5-4.5L21 12l4.5-1.5L27 6Z" />
+          </svg>
+          <span>NUSHE<span class="brand-mark-accent">`</span></span>
+        </a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" id="primary-navigation" data-navigation aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="shop.html" aria-current="page">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <form class="site-search" data-search-form action="shop.html" method="get" role="search">
+          <label class="visually-hidden" for="site-search">Search products</label>
+          <input id="site-search" type="search" name="q" placeholder="Search the collection" autocomplete="off">
+          <button type="submit" aria-label="Search">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10.8" cy="10.8" r="6.3" />
+              <path d="m15.4 15.4 4.2 4.2" />
+            </svg>
+          </button>
+        </form>
+        <a class="cart-link" href="shop.html#product-grid" data-cart-link aria-label="Shopping bag, 0 items">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 8h14l1 13H4L5 8Z" />
+            <path d="M9 9V6a3 3 0 0 1 6 0v3" />
+          </svg>
+          <span class="cart-count" data-cart-count aria-live="polite">0</span>
+        </a>
+      </div>
+    </header>
+    <main class="shop-page" id="main-content" tabindex="-1">
+      <section class="shop-banner" aria-labelledby="shop-title">
+        <div class="container shop-banner-content">
+          <p class="home-eyebrow"><span></span> The NUSHE` collection</p>
+          <h1 id="shop-title">Find your next favorite</h1>
+          <p>Thoughtful pieces for every mood, moment, and moonlit plan.</p>
+        </div>
+        <div class="wave-divider shop-banner-wave" aria-hidden="true"></div>
+      </section>
+
+      <div class="container shop-layout">
+        <aside class="card shop-filters" aria-label="Product filters">
+          <h2>Find your fit</h2>
+          <fieldset class="category-filter">
+            <legend>Shop by category</legend>
+            <div class="category-filter-options">
+              <button type="button" class="filter-category is-selected" data-category-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="filter-category" data-category-filter="clothes" aria-pressed="false">Clothes</button>
+              <button type="button" class="filter-category" data-category-filter="shoes" aria-pressed="false">Shoes</button>
+              <button type="button" class="filter-category" data-category-filter="bags" aria-pressed="false">Bags</button>
+              <button type="button" class="filter-category" data-category-filter="accessories" aria-pressed="false">Accessories</button>
+            </div>
+          </fieldset>
+
+          <div class="filter-control">
+            <label for="sort-products">Sort by</label>
+            <select id="sort-products" data-sort-products>
+              <option value="newest">Newest</option>
+              <option value="price-low-high">Price: low to high</option>
+              <option value="price-high-low">Price: high to low</option>
+              <option value="rating">Rating</option>
+            </select>
+          </div>
+
+          <div class="filter-control price-filter">
+            <div class="price-filter-heading">
+              <label for="price-range">Maximum price</label>
+              <output data-price-output for="price-range"></output>
+            </div>
+            <input id="price-range" type="range" min="0" max="30000" step="100" value="30000" data-price-range>
+          </div>
+        </aside>
+
+        <section class="shop-results" aria-labelledby="results-title">
+          <div class="shop-results-heading">
+            <div>
+              <h2 id="results-title">The collection</h2>
+              <p data-results-count aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="shop-product-grid" id="product-grid" data-product-grid aria-live="polite"></div>
+          <div class="card empty-products" data-empty-products hidden>
+            <svg viewBox="0 0 160 120" aria-hidden="true">
+              <path d="M37 53h86l8 49H29l8-49Z" />
+              <path d="M56 54V38a24 24 0 0 1 48 0v16" />
+              <path d="m52 22 3-8m53 8-3-8M79 12V5" />
+              <circle cx="80" cy="77" r="13" />
+              <path d="M74 78h12m-6-6v12" />
+              <path d="M22 37h8m100 0h8" />
+            </svg>
+            <h2>No products found</h2>
+            <p>We couldn't find a match in this tide. Try another category or loosen your filters.</p>
+            <button type="button" class="btn-outline" data-clear-filters>Clear filters</button>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wave-divider footer-wave" aria-hidden="true"></div>
+      <div class="container footer-grid">
+        <section class="footer-brand" aria-label="About NUSHE`">
+          <a class="brand" href="index.html" aria-label="NUSHE` home">
+            <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+              <path d="M4 25c5-5 10 5 16 0s11 5 16 0" />
+              <path d="M4 31c5-5 10 5 16 0s11 5 16 0" />
+              <path class="brand-star" d="m27 6 1.5 4.5L33 12l-4.5 1.5L27 18l-1.5-4.5L21 12l4.5-1.5L27 6Z" />
+            </svg>
+            <span>NUSHE<span class="brand-mark-accent">`</span></span>
+          </a>
+          <p>STYLE. BEAUTY. LIFESTYLE. Discover your everyday elegance with considered pieces made to feel like you.</p>
+        </section>
+        <nav class="footer-column" aria-label="Quick links">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-column" aria-label="Shop categories">
+          <h2>Categories</h2>
+          <ul>
+            <li><a href="shop.html?category=clothes">Clothes</a></li>
+            <li><a href="shop.html?category=shoes">Shoes</a></li>
+            <li><a href="shop.html?category=bags">Bags</a></li>
+            <li><a href="shop.html?category=accessories">Accessories</a></li>
+          </ul>
+        </nav>
+        <section class="footer-column footer-contact">
+          <h2>Get in touch</h2>
+          <p>Questions or styling help? We would love to hear from you.</p>
+          <a href="contact.html">Visit our contact page</a>
+        </section>
+      </div>
+      <div class="container footer-bottom">
+        <p class="copyright">&copy; <span data-current-year></span> NUSHE`. All rights reserved.</p>
+        <ul class="social-links" aria-label="Social media">
+          <li>
+            <a href="https://www.instagram.com/" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle class="social-dot" cx="17.5" cy="6.8" r="1" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.pinterest.com/" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3a9 9 0 0 0-3.3 17.4c-.1-1.5 0-3.2.4-4.8l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.9-2.5.9 0 1.3.7 1.3 1.5 0 .9-.6 2.3-.9 3.6-.3 1.1.5 2 1.6 2 1.9 0 3.3-2.4 3.3-5.2 0-2.2-1.5-3.9-4.2-3.9a4.8 4.8 0 0 0-5 4.9c0 .9.3 1.6.7 2.1.2.2.2.3.1.6l-.2.8c0 .3-.2.4-.5.3-1.3-.5-1.9-1.9-1.9-3.5 0-2.6 2.2-5.8 6.7-5.8 3.6 0 6 2.6 6 5.4 0 3.7-2 6.5-5 6.5-1 0-2-.6-2.3-1.2l-.6 2.4c-.4 1.6-1.2 3.1-1.8 4.3A9 9 0 1 0 12 3Z" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14 21v-8h2.7l.4-3H14V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.4-.1-2.6-.1-2.6 0-4.3 1.6-4.3 4.5V10H7.5v3h2.9v8H14Z" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+    <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="m6 14 6-6 6 6M12 8v11" />
+      </svg>
+    </button>
+  </body>
+</html>
